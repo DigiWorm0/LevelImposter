@@ -226,6 +226,46 @@
       "Path": "AdminHallway"
     },
     {
+      "ID": "room-skeldadmin",
+      "Map": 0,
+      "Path": "Admin/Ground"
+    },
+    {
+      "ID": "room-skeldreactor",
+      "Map": 0,
+      "Path": "Reactor/Ground"
+    },
+    {
+      "ID": "room-skeldweapons",
+      "Map": 0,
+      "Path": "Weapons/Ground"
+    },
+    {
+      "ID": "room-skeldnav",
+      "Map": 0,
+      "Path": "Cockpit/Ground"
+    },
+    {
+      "ID": "room-skeldcomms",
+      "Map": 0,
+      "Path": "Comms/Ground"
+    },
+    {
+      "ID": "room-skeldweaphall",
+      "Map": 0,
+      "Path": "TinyHallway/Room"
+    },
+    {
+      "ID": "room-skeldnorthhall",
+      "Map": 0,
+      "Path": "NorthHallway"
+    },
+    {
+      "ID": "room-skeldsouthhall",
+      "Map": 0,
+      "Path": "SouthHallway"
+    },
+    {
       "ID": "room-skeldnavhallway",
       "Map": 0,
       "Path": "BigYHallway"
